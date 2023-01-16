@@ -4,3 +4,9 @@
 
 # $SYS/MODULES
 *模块错误topic,用于检测模块异常错误
+
+# $SYS/client/connected/${clientId}
+*客户端连接事件
+
+# $SYS/client/disconnected/${clientId}
+*客户端断开连接事件
